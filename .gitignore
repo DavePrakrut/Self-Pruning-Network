@@ -1,0 +1,6 @@
+# Dataset
+data/
+
+# Cache directories
+__pycache__/
+*.pyc
